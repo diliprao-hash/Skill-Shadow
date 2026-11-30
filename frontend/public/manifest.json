@@ -1,13 +1,31 @@
+
 {
-  "background_color": "#080d1b",
-  "dir": "ltr",
-  "display": "standalone",
-  "name": "SkillShadow",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "SkillShadow",
-  "start_url": "/",
-  "theme_color": "#080d1b",
   "id": "/",
-  "description": "Discover your hidden skills, explore career paths, assess your abilities, identify skill gaps, and build a personalized roadmap for your future."
+  "name": "SkillShadow",
+  "short_name": "SkillShadow",
+  "description": "Discover your hidden skills, explore career paths, assess your abilities, identify skill gaps, and build a personalized roadmap for your future.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080D1B",
+  "theme_color": "#080D1B",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
