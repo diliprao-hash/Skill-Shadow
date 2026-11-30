@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.skillshadow.app",
+        "sha256_cert_fingerprints": ["85:C9:3D:56:C5:33:31:9D:25:05:C7:7A:63:54:C0:25:0E:59:78:7B:D2:5C:EB:61:C1:8F:FB:A2:A7:C8:9A:94"]
+      }
+    }]
