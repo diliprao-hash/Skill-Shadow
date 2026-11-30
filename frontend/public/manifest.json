@@ -1,0 +1,13 @@
+{
+  "background_color": "#080d1b",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "SkillShadow",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "SkillShadow",
+  "start_url": "/",
+  "theme_color": "#080d1b",
+  "id": "/",
+  "description": "Discover your hidden skills, explore career paths, assess your abilities, identify skill gaps, and build a personalized roadmap for your future."
+}
